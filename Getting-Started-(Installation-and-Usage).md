@@ -38,7 +38,7 @@ Flashlight: F
 
 Change Radar Modes: K
 
--------> DO NOT FORGET THESE TWO IF YOU WANT THE FIRE MODES TO SWITCH <----------
+## DO NOT FORGET THESE TWO IF YOU WANT THE FIRE MODES TO SWITCH
 (These are at the bottom of the weapons section of controls)
 
 Weapon Mode 1: T 
